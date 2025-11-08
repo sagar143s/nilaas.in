@@ -8,11 +8,8 @@ import SliderAuthenticStudio from "container/slider/SliderAuthenticStudio";
 import About from "container/about-us/AboutAuthenticStudio";
 import Services from "container/service/ServiceSix";
 import Portfolios from "container/portfolio/homes/PortfolioSeven";
-import IconBoxTwo from "container/icon-box/homes/IconBoxTwo";
-import Testimonial from "container/testimonial/homes/TestimonialFive";
-import Marquee from '../../components/marquee/marquee'
-import Video from '../../components/videos/home'
-
+import Marquee from '../../components/marquee/marquee';
+import Video from '../../components/videos/home';
 
 const HomeAuthenticStudio = () => {
     return (
@@ -27,9 +24,6 @@ const HomeAuthenticStudio = () => {
                 <Video/>
                 <Services/>
                 <Portfolios/>
-             
-                {/* <IconBoxTwo/> */}
-                {/* <Testimonial/> */}
                 <Marquee/>
                 <Footer/>
             </LayoutDefault>
